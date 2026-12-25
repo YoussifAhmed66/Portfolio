@@ -4,73 +4,90 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="https://public-frontend-cos.metadl.com/mgx/img/favicon.png" type="image/png">
-    <title>Youssif Ahmed Abdallah - Software Developer Portfolio</title>
-    <link rel="stylesheet" href="./style.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>Youssif Ahmed - Portfolio</title>
+    <link rel="icon" type="image/png" href="imgs/favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script defer src="script.js"></script>
 </head>
 
-<body>
+<body class="dark-mode">
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
             <div class="nav-logo">
-                <span class="logo-text">YA</span>
+                <a href="#home">
+                    <!-- <span class="nav-brand-full">Youssif Ahmed Abdallah</span> -->
+                    <span class="nav-brand-mobile">Youssif Ahmed</span>
+                </a>
             </div>
             <ul class="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#education" class="nav-link">Education</a></li>
-                <li><a href="#training" class="nav-link">Training</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-                <li><a href="https://drive.google.com/file/d/1rV81O3QoBOlvWqj_Ve1kSzKv8-Ee2TKd/view?usp=drive_link"
-                        target="_blank" class="nav-link resume-link"><i class="fas fa-download"></i> Resume</a></li>
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#experience" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#education" class="nav-link">Education</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#training" class="nav-link">Training</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+                <!-- Resume link that stands out -->
+                <li class="nav-item">
+                    <a href="Youssif Ahmed Abdallah.pdf"
+                        class="nav-link resume-link" target="_blank">Resume</a>
+                </li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="theme-switch">
+                <input type="checkbox" id="theme-toggle">
+                <label for="theme-toggle" class="switch">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </label>
+            </div>
+            <div class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="gradient-text">Youssif Ahmed</span>
-                        <br>Abdallah
-                    </h1>
-                    <p class="hero-subtitle">Software Developer | AI & Data Science Trainee</p>
-                    <p class="hero-description">
-                        Passionate about building scalable solutions with Python, AI, and full-stack development
-                    </p>
-                    <div class="hero-buttons">
-                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                        <a href="#projects" class="btn btn-secondary">View Projects</a>
-                    </div>
-                </div>
-                <div class="hero-image">
-                    <div class="profile-card">
-                        <div class="profile-img">
-                            <img src="imgs/My_Photo.jpg" alt="Youssif Ahmed Abdallah" class="profile-photo">
-                        </div>
-                        <div class="floating-elements">
-                            <div class="floating-icon python"><i class="fab fa-python"></i></div>
-                            <div class="floating-icon ml"><i class="fas fa-robot"></i></div>
-                            <div class="floating-icon database"><i class="fas fa-database"></i></div>
-                            <div class="floating-icon ai"><i class="fas fa-brain"></i></div>
-                        </div>
-                    </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Youssif Ahmed Abdallah</span>
+                </h1>
+                <p class="hero-subtitle">Data and AI Engineer</p>
+                <p class="hero-description">
+                    <i>Where logic meets creativity</i>
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
                 </div>
             </div>
         </div>
         <div class="scroll-indicator">
-            <div class="scroll-arrow"></div>
+            <a href="#about" aria-label="Scroll to about section">
+                <i class="fas fa-chevron-down"></i>
+            </a>
         </div>
     </section>
 
@@ -79,127 +96,64 @@
         <div class="container">
             <h2 class="section-title">About Me</h2>
             <div class="about-content">
-                <div class="about-main">
-                    <div class="about-photo">
+                <div class="about-text">
+                    <p>
+                        I'm Youssif Ahmed Abdallah, a Data and AI Engineer with a background in Computer Science and
+                        Mathematics and hands-on experience in data operations, analytics, machine learning, and AI
+                        application development.
+                    </p>
+                    <p>
+                        At Wavz for Digital Transformation, I support data quality and analytics for the Digilians
+                        platform, audit large operational datasets, automate recurring workflows, and coordinate
+                        technical requirements across Operations, Data, and Development teams.
+                    </p>
+                    <p>
+                        I also helped build the production-deployed Digilians AI Assistant, developing its agent and
+                        tools with LangGraph, LangChain, and the OpenAI API. My project work includes Arabic legal AI,
+                        retrieval-augmented generation, multimodal processing, and predictive analytics.
+                    </p>
+                    <p>
+                        I work with Python, SQL, machine learning, data engineering, and AI tools to turn complex
+                        requirements and data into useful, dependable solutions.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
                         <img src="imgs/My_Photo.jpg" alt="Youssif Ahmed Abdallah" class="about-image">
-                    </div>
-                    <div class="about-text">
-                        <p class="about-description">
-                            I'm Youssif Ahmed Abdallah, a Computer Science and Mathematics graduate from Helwan
-                            University (Class of 2025, GPA 2.93/4.0), passionate about software development, AI, and
-                            data science. I focus on building robust, scalable applications using Python and
-                            Object-Oriented Programming (OOP), with expertise in MySQL database design and full-stack
-                            development using PHP Laravel.
-                        </p>
-                        <p class="about-description">
-                            Currently, I'm advancing my expertise through the Digital Egypt Pioneers Initiative (DEPI)
-                            in AI and Data Science, where I'm sharpening my abilities in Python-based data analysis,
-                            machine learning algorithms, and libraries such as Pandas, NumPy, Matplotlib, and
-                            Scikit-learn. This includes hands-on practice in model evaluation, feature engineering,
-                            optimization, and problem-solving in software contexts.
-                        </p>
-                        <p class="about-description">
-                            I also completed ITI summer training in Full-Stack Web Development, which gave me practical
-                            exposure to Laravel, PHP, and MySQL.
-                        </p>
-                        <p class="about-description">
-                            I am driven to grow in AI and data science, applying my skills to create intelligent,
-                            impactful solutions that enable smarter, more efficient, and sustainable systems.
-                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
+    <!-- Experience Section -->
+    <section id="experience" class="training">
         <div class="container">
-            <h2 class="section-title">Skills</h2>
-            <div class="skills-grid">
-                <!-- Programming Languages Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fas fa-code skill-icon"></i>
-                        <h3>Programming Languages</h3>
+            <h2 class="section-title">Professional Experience</h2>
+            <div class="training-content">
+                <div class="training-item">
+                    <div class="training-icon">
+                        <div class="logo-container">
+                            <img src="imgs/wavz.png" alt="Wavz Logo" class="training-logo">
+                        </div>
                     </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">PHP</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">C/C++ (Basic)</span>
-                    </div>
-                </div>
-
-                <!-- Frameworks Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fas fa-layer-group skill-icon"></i>
-                        <h3>Frameworks</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Beautiful Soup (Python)</span>
-                        <span class="skill-tag">Laravel (PHP)</span>
-                    </div>
-                </div>
-
-                <!-- Databases Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fas fa-database skill-icon"></i>
-                        <h3>Databases</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">Database Design</span>
-                        <span class="skill-tag">Data Modeling</span>
-                        <span class="skill-tag">Normalization</span>
-                    </div>
-                </div>
-
-                <!-- Version Control Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fab fa-git-alt skill-icon"></i>
-                        <h3>Version Control</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">GitHub (Basics)</span>
-                    </div>
-                </div>
-
-                <!-- Software Engineering Concepts Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fas fa-cogs skill-icon"></i>
-                        <h3>Software Engineering Concepts</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Object-Oriented Programming (OOP)</span>
-                        <span class="skill-tag">Full Software Development Lifecycle (SDLC)</span>
-                        <span class="skill-tag">Problem Solving</span>
-                        <span class="skill-tag">Algorithms & Data Structures</span>
-                        <span class="skill-tag">Testing</span>
-                        <span class="skill-tag">Agile Methodology</span>
-                        <span class="skill-tag">Waterfall Model</span>
-                        <span class="skill-tag">Prototyping</span>
-                    </div>
-                </div>
-
-                <!-- Soft Skills Card -->
-                <div class="skill-card">
-                    <div class="skill-card-header">
-                        <i class="fas fa-users skill-icon"></i>
-                        <h3>Soft Skills</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag soft">Problem Solving</span>
-                        <span class="skill-tag soft">Quick and Autonomous Learning</span>
-                        <span class="skill-tag soft">Attention to Details</span>
-                        <span class="skill-tag soft">Teamwork and Collaboration</span>
+                    <div class="training-details">
+                        <h3>Data &amp; AI Associate</h3>
+                        <p class="institution">Wavz for Digital Transformation</p>
+                        <p class="duration">Feb 2025 - Present</p>
+                        <ul class="training-points">
+                            <li>Audited, validated, and cleaned more than 20,000 lecture records for the Digilians platform.</li>
+                            <li>Prepared training-hours reports for 13 partner companies across four payment batches per round to support reconciliation and billing.</li>
+                            <li>Automated recurring operational workflows with Python, reducing some processes from a week to about one day.</li>
+                            <li>Coordinated requirements and issue resolution across Operations, Data, and Development teams, and helped define data validation rules.</li>
+                        </ul>
+                        <h3>Digilians AI Assistant | Production AI Application</h3>
+                        <ul class="training-points">
+                            <li>Helped design and develop a production-deployed AI assistant, with primary responsibility for its AI agent and tools using LangGraph, LangChain, and the OpenAI API.</li>
+                            <li>Built a Text-to-SQL agent and tools for database schema exploration, SQL execution, Excel report generation, and chart visualization.</li>
+                            <li>Added context validation and prompt injection detection, and integrated the agent with the management system through Unix Domain Sockets and streamed responses.</li>
+                            <li>Contributed to system architecture, frontend integration, and deployment.</li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -210,21 +164,16 @@
     <section id="education" class="education">
         <div class="container">
             <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="imgs/Science logo.png" alt="Faculty of Science Logo" class="timeline-logo-img">
+            <div class="education-content">
+                <div class="education-item">
+                    <div class="education-icon">
+                        <img src="imgs/Science logo.png" alt="Science Logo" class="education-logo">
                     </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date-badge">2025</div>
-                        <div class="timeline-header">
-                            <div class="timeline-text">
-                                <h3>Bachelor's Degree in Computer Science and Mathematics</h3>
-                                <h4>Faculty of Science, Helwan University</h4>
-                            </div>
-                        </div>
-                        <p>Grade: 73.24% – Good (Equivalent to GPA: 2.93/4.0)</p>
-                        <p>Strong foundation in computer science principles, mathematics, and programming concepts.</p>
+                    <div class="education-details">
+                        <h3>Bachelor's Degree in Computer Science and Mathematics</h3>
+                        <p class="institution">Faculty of Science, Helwan University</p>
+                        <p class="grade">Grade: 73.24% – Good (Equivalent to GPA: 2.93/4.0)</p>
+                        <p class="duration">2025</p>
                     </div>
                 </div>
             </div>
@@ -232,51 +181,237 @@
     </section>
 
     <!-- Training Section -->
+    <!-- Training Section -->
     <section id="training" class="training">
         <div class="container">
             <h2 class="section-title">Training</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="imgs/DEPI logo.png" alt="DEPI Logo" class="timeline-logo-img">
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date-badge">2025 - Ongoing</div>
-                        <div class="timeline-header">
-                            <div class="timeline-text">
-                                <h3>AI and Data Science Training</h3>
-                                <h4>Digital Egypt Pioneers Initiative (DEPI)</h4>
-                            </div>
+            <div class="training-content">
+                <div class="training-item">
+                    <div class="training-icon">
+                        <div class="logo-container">
+                            <img src="imgs/DEPI logo.png" alt="DEPI Logo" class="training-logo">
                         </div>
-                        <p>Building skills in Python, machine learning, and algorithm development for data analysis.
-                            Practicing with tools like Pandas, NumPy, Matplotlib, and Scikit-learn.</p>
-                        <ul>
-                            <li>Model evaluation and feature engineering</li>
-                            <li>Supervised learning and optimization techniques</li>
-                            <li>Analytical thinking and problem-solving</li>
+                    </div>
+                    <div class="training-details">
+                        <h3>DEPI | AI and Data Science</h3>
+                        <p class="institution">Digital Egypt Pioneers Initiative</p>
+                        <p class="duration">Jun 2025 - Dec 2025</p>
+                        <ul class="training-points">
+                            <li>Developing strong skills in Python programming for data analysis and machine learning.
+                            </li>
+                            <li>Performing Exploratory Data Analysis (EDA) using Pandas, NumPy, Matplotlib, and Seaborn
+                                to
+                                identify trends and patterns. </li>
+                            <li>Applying data preprocessing techniques including cleaning, encoding, scaling, and
+                                feature selection to prepare data for modeling. </li>
+                            <li>Building and evaluating supervised learning models using Scikit-learn with a focus on
+                                performance metrics and optimization. </li>
+                            <li>Practicing data visualization and storytelling to communicate insights effectively.
+                            </li>
                         </ul>
+                        <div class="training-links">
+                            <a href="https://drive.google.com/file/d/1zfnYBBNYsRoB3q3yCFZfvljJkP8WUpWX/view?usp=sharing"
+                                class="btn btn-small btn-outline" target="_blank">
+                                View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="training-item">
+                    <div class="training-icon">
+                        <div class="logo-container">
+                            <img src="imgs/ITI logo.png" alt="ITI Logo" class="training-logo">
+                        </div>
+                    </div>
+                    <div class="training-details">
+                        <h3>ITI (summer training) | Full-Stack Web Development</h3>
+                        <p class="institution">Information Technology Institute</p>
+                        <p class="duration">Jul 2024 - Aug 2024</p>
+                        <ul class="training-points">
+                            <li>Practiced backend logic implementation using Laravel and PHP</li>
+                            <li>Applied database design principles to build dynamic systems with MySQL</li>
+                            <li>Practiced database integration, routing, MVC structure, and clean code practices</li>
+                            <li>Collaborated with a team to simulate real-world project environments</li>
+                        </ul>
+                        <div class="training-links">
+                            <a href="https://drive.google.com/file/d/1HEGiaWAMulG9aR_XMKaDzjF5JelFlNAD/view?usp=sharing"
+                                class="btn btn-small btn-outline" target="_blank">
+                                View Certificate
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-database"></i>
+                            <span>SQL</span>
+                        </div>
+                        <!-- <div class="skill-item">
+                            <i class="fab fa-php"></i>
+                            <span>PHP</span>
+                        </div> -->
+                        <div class="skill-item">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS3</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category skill-compact">
+                    <h3><i class="fas fa-brain"></i> AI &amp; Machine Learning</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/fastapi/667eea" alt=""><span>FastAPI</span></div>
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/langchain/667eea" alt=""><span>LangChain</span></div>
+                        <div class="skill-item"><i class="fas fa-diagram-project"></i><span>LangGraph</span></div>
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/scikitlearn/667eea" alt=""><span>Scikit-learn</span></div>
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/mlflow/667eea" alt=""><span>MLflow</span></div>
+                        <div class="skill-item"><i class="fas fa-layer-group"></i><span>RAG</span></div>
+                        <div class="skill-item"><i class="fas fa-robot"></i><span>AI Agents</span></div>
+                        <div class="skill-item"><i class="fas fa-file-image"></i><span>OCR</span></div>
+                        <div class="skill-item"><i class="fas fa-volume-up"></i><span>Text-to-Speech</span></div>
+                    </div>
+                </div>
+                <div class="skill-category skill-compact">
+                    <h3><i class="fas fa-chart-line"></i> Data &amp; Analytics</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/numpy/667eea" alt=""><span>NumPy</span></div>
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/pandas/667eea" alt=""><span>Pandas</span></div>
+                        <div class="skill-item"><i class="fas fa-chart-column"></i><span>Matplotlib</span></div>
+                        <div class="skill-item"><i class="fas fa-water"></i><span>Seaborn</span></div>
+                        <div class="skill-item"><img src="https://cdn.simpleicons.org/plotly/667eea" alt=""><span>Plotly</span></div>
+                        <div class="skill-item"><i class="fas fa-gauge-high"></i><span>Dash</span></div>
+                        <div class="skill-item"><i class="fas fa-magnifying-glass-chart"></i><span>EDA</span></div>
+                        <div class="skill-item"><i class="fas fa-sliders"></i><span>Feature Engineering</span></div>
+                        <div class="skill-item"><i class="fas fa-spider"></i><span>Beautiful Soup</span></div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-logo">
-                        <img src="imgs/ITI logo.png" alt="ITI Logo" class="timeline-logo-img">
-                    </div>
-                    <div class="timeline-content">
-                        <div class="timeline-date-badge">Jul 2024 - Aug 2024</div>
-                        <div class="timeline-header">
-                            <div class="timeline-text">
-                                <h3>Full-Stack Web Development</h3>
-                                <h4>ITI (Summer Training)</h4>
-                            </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> Software Engineering Concepts</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-cube"></i>
+                            <span>Object-Oriented Programming (OOP)</span>
                         </div>
-                        <p>Practiced backend logic implementation using Laravel and PHP.
-                            Applied database design principles to build dynamic systems with MySQL.</p>
-                        <ul>
-                            <li>Database integration and routing</li>
-                            <li>MVC structure and clean code practices</li>
-                            <li>Team collaboration in real-world projects</li>
-                        </ul>
+                        <!-- <div class="skill-item">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Full Software Development Lifecycle (SDLC)</span>
+                        </div> -->
+                        <!-- <div class="skill-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span>Problem Solving</span>
+                        </div> -->
+                        <div class="skill-item">
+                            <i class="fas fa-sitemap"></i>
+                            <span>Algorithms & Data Structures</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-vial"></i>
+                            <span>Testing</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-users"></i>
+                            <span>Agile Methodology</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-water"></i>
+                            <span>Waterfall Model</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> Databases</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <img src="https://cdn.simpleicons.org/mysql/667eea" alt="MySQL">
+                            <span>MySQL</span>
+                        </div>
+                        <div class="skill-item"><i class="fas fa-database"></i><span>PostgreSQL</span></div>
+                        <div class="skill-item">
+                            <i class="fas fa-project-diagram"></i>
+                            <span>Database Design</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-sitemap"></i>
+                            <span>Data Modeling</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-compress-alt"></i>
+                            <span>Normalization</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3><i class="fas fa-code-branch"></i> Version Control</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                        <div class="skill-item"><i class="fab fa-github"></i><span>GitHub</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-gears"></i> Automation</h3>
+                    <div class="skill-items">
+                        <div class="skill-item"><i class="fab fa-python"></i><span>Python Scripting</span></div>
+                        <div class="skill-item"><i class="fas fa-globe"></i><span>Selenium</span></div>
+                        <div class="skill-item"><i class="fas fa-diagram-project"></i><span>n8n</span></div>
+                        <div class="skill-item"><i class="fas fa-gears"></i><span>Workflow Automation</span></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-user-friends"></i> Soft Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-puzzle-piece"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Quick and Autonomous Learning</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-search"></i>
+                            <span>Attention to Details</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-users"></i>
+                            <span>Teamwork and Collaboration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <i class="fas fa-flag"></i>
+                            <span>Arabic: Native</span>
+                        </div>
+                        <div class="skill-item">
+                            <i class="fas fa-globe-americas"></i>
+                            <span>English: B2 (Upper intermediate)</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -289,64 +424,117 @@
             <h2 class="section-title">Featured Projects</h2>
             <div class="projects-grid">
                 <div class="project-card">
-                    <div class="project-thumbnail">
-                        <img src="imgs/Employee.png" alt="Employee Management System" class="project-thumbnail-img">
-                    </div>
+                    <!-- <div class="project-image">
+                        <img src="imgs/Employee.png" alt="Employee Management System" class="project-img">
+                    </div> -->
                     <div class="project-content">
-                        <div class="project-header">
-                            <i class="fas fa-users project-icon"></i>
-                            <h3>Employee Management System</h3>
-                        </div>
+                        <h3>Qanouny - AI Legal Assistant</h3>
                         <ul class="project-description">
-                            <li>Built command-line application using Python and Object-Oriented Programming (OOP)</li>
-                            <li>Implemented comprehensive CRUD operations for employee record management</li>
-                            <li>Designed CSV file storage system for persistent data handling</li>
-                            <li>Created user-friendly interface for seamless employee data manipulation</li>
+                            <li>Designed and implemented a production-ready RAG architecture tailored for Arabic legal
+                                language and high-risk decision environments, leveraging Groq API for the LLM. </li>
+                            <li>Developed an end-to-end multi-modal AI pipeline integrating OCR and speech-to-text to
+                                process text, audio, and images, and engineered a vector-based retrieval system using
+                                ChromaDB and multilingual embeddings. </li>
+                            <li>Integrated risk-aware intelligence layers and legal term simplification into the
+                                responses,
+                                ensuring source-grounded, auditable, and transparent outputs suitable for critical legal
+                                contexts.</li>
+                            <li>Collaborated closely with Data Engineering and Flutter teams to ensure seamless
+                                integration
+                                and deployment in a real-world production environment. </li>
                         </ul>
                         <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">OOP</span>
-                            <span class="tech-tag">CSV</span>
-                            <span class="tech-tag">CRUD</span>
+                            <span>Python</span>
+                            <span>RAG</span>
+                            <span>Embeddings</span>
+                            <span>ChromaDB</span>
+                            <span>OCR</span>
+                            <span>Speech-to-Text</span>
+                            <span>LLMs</span>
+                            <span>Groq API</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/YoussifAhmed66/DEPI-Final-Python-Project" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
+                            <a href="https://drive.google.com/drive/folders/1EWF-JZJ7UbwPPXcPlzLSNlOpviCv7eC9?usp=drive_link"
+                                class="btn btn-small btn-outline" target="_blank">Overview</a>
                         </div>
                     </div>
                 </div>
-
                 <div class="project-card">
-                    <div class="project-thumbnail">
-                        <img src="imgs/Web Scraping.jpg" alt="Web Scraping Task" class="project-thumbnail-img">
-                    </div>
+                    <!-- <div class="project-image">
+                        <img src="imgs/Web Scraping.jpg" alt="Web Scraping Project" class="project-img">
+                    </div> -->
                     <div class="project-content">
-                        <div class="project-header">
-                            <i class="fas fa-spider project-icon"></i>
-                            <h3>Web Scraping Task</h3>
-                        </div>
+                        <h3>Telco Customer Churn Analysis and Prediction</h3>
                         <ul class="project-description">
-                            <li>Developed web scraping solution using Beautiful Soup library for data extraction</li>
-                            <li>Implemented HTML parsing techniques to extract structured data from websites</li>
-                            <li>Created dual output system saving data in both CSV and JSON formats</li>
-                            <li>Demonstrated advanced data manipulation and file handling capabilities</li>
+                            <li>Developed an end-to-end machine learning pipeline to predict customer churn, enabling
+                                proactive retention strategies for a telecommunications company. </li>
+                            <li>Performed comprehensive Exploratory Data Analysis (EDA) using Seaborn and Matplotlib to
+                                uncover hidden patterns and identify key churn drivers, such as contract types and
+                                billing methods. </li>
+                            <li>Evaluated and compared the performance of XGBoost, LightGBM, and Logistic Regression
+                                to identify the most reliable model for distinguishing between churners and loyal
+                                customers. </li>
+                            <li>Optimized the winning models through a strategic two-stage hyperparameter tuning
+                                process (RandomizedSearchCV followed by GridSearchCV), achieving a high Recall of 81.3%
+                                and an AUC-ROC of 84.4%.</li>
                         </ul>
                         <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-                            <span class="tech-tag">Beautiful Soup</span>
-                            <span class="tech-tag">CSV</span>
-                            <span class="tech-tag">JSON</span>
+                            <span>Python</span>
+                            <span>Classification</span>
+                            <span>EDA</span>
+                            <span>RandomizedSearchCV</span>
+                            <span>Hyperparameter Tuning</span>
+                            <span>GridSearchCV</span>
+                            <span>Logistic Regression</span>
+                            <span>Random Forest</span>
+                            <span>XGBoost</span>
+                            <span>LightGBM</span>
+
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/YoussifAhmed66/DEPI-web-Scraping-Task" target="_blank"
-                                class="project-link">
-                                <i class="fab fa-github"></i> View Code
-                            </a>
+                            <a href="https://github.com/YoussifAhmed66/Customer-Churn-Analysis-and-Prediction"
+                                class="btn btn-small btn-outline" target="_blank"><i class="fab fa-github"></i>
+                                GitHub</a>
+                            <a href="https://www.kaggle.com/code/youssifahmed66/customer-churn-analysis-and-prediction"
+                                class="btn btn-small btn-outline" target="_blank"><i class="fab fa-kaggle"></i>
+                                Kaggle</a>
                         </div>
                     </div>
                 </div>
+                <!-- <div class="project-card">
+                    <div class="project-image">
+                        <img src="imgs/Web Scraping.jpg" alt="Web Scraping Project" class="project-img">
+                    </div> 
+                    <div class="project-content">
+                        <h3>Loan Approval Prediction</h3>
+                        <ul class="project-description">
+                            <li>Developed a machine learning workflow to automate loan approval decisions based on
+                                customer demographics and financial history. </li>
+                            <li>Performed Exploratory Data Analysis (EDA) using Seaborn and Matplotlib to identify key
+                                correlations between applicant income and loan status. </li>
+                            <li>Conducted a comparative analysis between Logistic Regression and Decision Tree
+                                classifiers
+                                to determine the optimal model for risk assessment. </li>
+                            <li>Optimized model performance using GridSearchCV for hyperparameter tuning, achieving a
+                                final Accuracy of 86% and an F1-Score of 91%. </li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Classification</span>
+                            <span>EDA</span>
+                            <span>GridSearchCV</span>
+                            <span>Logistic Regression</span>
+                            <span>Decision Tree</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/YoussifAhmed66/DEPI-web-Scraping-Task"
+                                class="btn btn-small btn-outline" target="_blank">GitHub</a>
+                        </div>
+                </div> -->
+            </div>
+            <!-- View All Projects Button -->
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="projects.html" class="btn btn-primary">View All Projects</a>
             </div>
         </div>
     </section>
@@ -357,67 +545,51 @@
             <h2 class="section-title">Get In Touch</h2>
             <div class="contact-content">
                 <div class="contact-info">
-                    <h3>Let's Work Together</h3>
-                    <p>I'm always interested in new opportunities and exciting projects.
-                        Feel free to reach out if you'd like to discuss potential collaborations.</p>
-
+                    <h3>Let's work together!</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
                     <div class="contact-items">
                         <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <div>
-                                <h4>Location</h4>
-                                <p>Giza, Egypt</p>
-                            </div>
+                            <i class="fas fa-envelope"></i>
+                            <span>yoossifahmed66@gmail.com</span>
                         </div>
                         <div class="contact-item">
                             <i class="fas fa-phone"></i>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>+201143095568</p>
-                            </div>
+                            <span>+201143095568</span>
                         </div>
                         <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>yoossifahmed66@gmail.com</p>
-                            </div>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Giza, Egypt</span>
                         </div>
                     </div>
-
                     <div class="social-links">
-                        <a href="https://linkedin.com/in/youssif-ahmed-66-dev/" target="_blank" class="social-link">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/YoussifAhmed66" target="_blank" class="social-link">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="/cdn-cgi/l/email-protection#aad3c5c5d9d9c3cccbc2c7cfce9c9ceacdc7cbc3c684c9c5c7"
-                            class="social-link">
+                        <a href="https://www.linkedin.com/in/youssif-ahmed-66-dev/" class="social-link" target="_blank"
+                            aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/YoussifAhmed66" class="social-link" target="_blank"
+                            aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://www.kaggle.com/youssifahmed66" class="social-link" target="_blank"
+                            aria-label="GitHub"><i class="fab fa-kaggle"></i></a>
+                        <a href="mailto:yoossifahmed66@gmail.com" class="social-link" aria-label="Email">
                             <i class="fas fa-envelope"></i>
                         </a>
                     </div>
                 </div>
 
-                <div class="contact-form">
-                    <form id="contactForm">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" placeholder="Your Message" rows="6"
-                                required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                    <div id="form-status" class="form-status"></div>
-                </div>
+                <!-- Updated Form with Formspree -->
+                <form class="contact-form" action="https://formspree.io/f/manbkwjp" method="POST">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" name="_subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
             </div>
         </div>
     </section>
@@ -426,14 +598,21 @@
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
-                <p>&copy; 2025 Youssif Ahmed Abdallah. All rights reserved.</p>
-                <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+                <div class="footer-text">
+                    <p>&copy; 2026 Youssif Ahmed Abdallah.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#education">Education</a>
+                    <a href="#training">Training</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
             </div>
         </div>
     </footer>
-
-    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
-    <script src="./script.js"></script>
 </body>
 
 </html>
